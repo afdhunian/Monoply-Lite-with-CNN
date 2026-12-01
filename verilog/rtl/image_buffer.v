@@ -1,101 +1,36 @@
-
 `timescale 1ns/1ps
 
-module tb_image_buffer;
+module image_buffer (
+    input wire clk,
+    input wire rst_n,
 
-    reg clk;
-    reg rst_n;
+    input wire wr_en,
+    input wire [9:0] wr_addr,
+    input wire [7:0] wr_data,
 
-    reg wr_en;
-    reg [9:0] wr_addr;
-    reg [7:0] wr_data;
+    input wire [9:0] rd_addr,
+    output reg [7:0] rd_data
+);
 
-    reg [9:0] rd_addr;
-    wire [7:0] rd_data;
+    // 32 x 32 grayscale image
+    // Total pixels = 1024
+    reg [7:0] memory [0:1023];
 
-    // Unit Under Test
-    image_buffer dut (
-        .clk(clk),
-        .rst_n(rst_n),
-        .wr_en(wr_en),
-        .wr_addr(wr_addr),
-        .wr_data(wr_data),
-        .rd_addr(rd_addr),
-        .rd_data(rd_data)
-    );
-
-    // Clock period = 10 ns
-    always #5 clk = ~clk;
-
-    task write_pixel;
-        input [9:0] address;
-        input [7:0] data;
-        begin
-            @(negedge clk);
-            wr_en = 1;
-            wr_addr = address;
-            wr_data = data;
-
-            @(posedge clk);
-            #1;
+    // Write pixel data
+    always @(posedge clk) begin
+        if (wr_en) begin
+            memory[wr_addr] <= wr_data;
         end
-    endtask
+    end
 
-    task read_pixel;
-        input [9:0] address;
-        input [7:0] expected;
-        begin
-            @(negedge clk);
-            wr_en = 0;
-            rd_addr = address;
-
-            @(posedge clk);
-            #1;
-
-            $display(
-                "Address: %0d | Data: %h | Expected: %h",
-                address, rd_data, expected
-            );
-
-            if (rd_data !== expected)
-                $fatal(1, "IMAGE BUFFER TEST FAILED!");
+    // Read pixel data
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            rd_data <= 8'd0;
         end
-    endtask
-
-    initial begin
-        clk = 0;
-        rst_n = 0;
-        wr_en = 0;
-        wr_addr = 0;
-        wr_data = 0;
-        rd_addr = 0;
-
-        $display("================================");
-        $display("  IMAGE BUFFER TEST START");
-        $display("================================");
-
-        // Reset
-        repeat (2) @(posedge clk);
-        @(negedge clk);
-        rst_n = 1;
-
-        // Write test pixels
-        write_pixel(0,    8'h12);
-        write_pixel(1,    8'hA5);
-        write_pixel(100,  8'h7F);
-        write_pixel(1023, 8'hFF);
-
-        // Read and verify pixels
-        read_pixel(0,    8'h12);
-        read_pixel(1,    8'hA5);
-        read_pixel(100,  8'h7F);
-        read_pixel(1023, 8'hFF);
-
-        $display("================================");
-        $display(" IMAGE BUFFER TEST PASSED");
-        $display("================================");
-
-        $finish;
+        else begin
+            rd_data <= memory[rd_addr];
+        end
     end
 
 endmodule
