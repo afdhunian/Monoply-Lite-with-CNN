@@ -316,18 +316,14 @@ In addition to the Monopoly Lite with CNN project, this repository also includes
 
 The project demonstrates the development of a custom hardware peripheral using Verilog HDL to control 10 LEDs through the NIOS V processor. It covers SoC integration using Platform Designer, software development, ModelSim simulation, and hardware implementation on the Intel Cyclone-V FPGA platform.
 
-**Project Repository**
+**Project Repositories**
 
-[NIOS V RISC-V SoC Design on FPGA Cyclone-V](./NIOS-V-RISC-V-SoC-Design-Cyclone-V/)
+- [Standalone GitHub Repository](https://github.com/afdhunian/NIOS-V-RISC-V-SoC-Design-Cyclone-V) - Original repository containing the complete NIOS V project.
+- [Integrated Project Folder](https://github.com/afdhunian/Monoply-Lite-with-CNN/tree/main/NIOS-V-RISC-V-SoC-Design-Cyclone-V) - NIOS V project directory within this repository.
 
 **Video Tutorial**
 
 [NIOS V RISC-V SoC Design on FPGA Cyclone-V – Watch on YouTube](https://youtu.be/VhNwVoe7V5U)
-
-**Project Author**
-
-Muhamad Afdhu  
-Electrical Engineering Student, Telkom University
 
 **Learning Materials and Technical References**
 
