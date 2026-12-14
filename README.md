@@ -308,14 +308,42 @@ The completed system will be evaluated based on the following parameters:
 
 ---
 
-## 11. Author
+## 11. Other FPGA Projects
+
+### NIOS V (RISC-V) SoC Design on FPGA Cyclone-V
+
+In addition to the Monopoly Lite with CNN project, this repository also includes a separate FPGA development project focused on designing and implementing a System-on-Chip (SoC) using the NIOS V processor based on the RISC-V architecture.
+
+The project demonstrates the development of a custom hardware peripheral using Verilog HDL to control 10 LEDs through the NIOS V processor. It covers SoC integration using Platform Designer, software development, ModelSim simulation, and hardware implementation on the Intel Cyclone-V FPGA platform.
+
+**Project Repository**
+
+[NIOS V RISC-V SoC Design on FPGA Cyclone-V](./NIOS-V-RISC-V-SoC-Design-Cyclone-V/)
+
+**Video Tutorial**
+
+[NIOS V RISC-V SoC Design on FPGA Cyclone-V – Watch on YouTube](https://youtu.be/VhNwVoe7V5U)
+
+**Project Author**
+
+Muhamad Afdhu  
+Electrical Engineering Student, Telkom University
+
+**Learning Materials and Technical References**
+
+Dr. Rizki Ardianto Priramadhi, S.T., M.T.
+
+- [Academic Profile](https://rizkia.staff.telkomuniversity.ac.id/)
+- [GitHub Profile](https://github.com/rizki-ap)
+
+---
+
+## 12. Author
 
 **Muhamad Afdhu**
 
 Electrical Engineering  
 Telkom University
-
-Student ID: 101022330171
 
 ---
 
