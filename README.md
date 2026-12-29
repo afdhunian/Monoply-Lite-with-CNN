@@ -33,6 +33,11 @@ The project aims to develop an interactive Monopoly-style game using the **Teras
 | Number of Players | 2 Players |
 | Development Status | In Progress |
 
+### 📄 Project Report
+
+The complete project documentation is available in the following PDF:
+
+[**View Final Project Report (PDF)**](dokumentasi/Final%20Project%20Report.pdf)
 ---
 
 ## 2. System Architecture
