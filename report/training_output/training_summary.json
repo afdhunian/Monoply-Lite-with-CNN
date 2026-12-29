@@ -1,0 +1,31 @@
+{
+  "run_name": "dice_cnn_20261224_161605",
+  "seed": 42,
+  "config": {
+    "seed": 42,
+    "image_size": 32,
+    "batch_size": 32,
+    "epochs": 150,
+    "learning_rate": 0.001,
+    "early_stopping_patience": 20,
+    "reduce_lr_patience": 7,
+    "reduce_lr_factor": 0.5,
+    "preprocessed_root": "preprocessed",
+    "output_root": "training_output",
+    "backup_root": "algorithm/backups",
+    "original_weights_backup": "algorithm/exported_weight_ke2",
+    "class_names": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "train_samples": 670,
+  "valid_samples": 132,
+  "best_val_accuracy": 0.9848484992980957,
+  "best_epoch": 18,
+  "checkpoint": "training_output\\dice_cnn_20261224_161605\\best_model.keras"
+}
