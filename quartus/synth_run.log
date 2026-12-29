@@ -1,0 +1,808 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Shell
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Tue Dec 29 13:57:18 2026
+Info: Command: quartus_sh -t build.tcl
+Info (125061): Changed top-level design entity name to "cnn_top"
+Info (23030): Evaluation of Tcl script build.tcl was successful
+Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4706 megabytes
+    Info: Processing ended: Tue Dec 29 13:57:19 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Tue Dec 29 13:57:20 2026
+Info: Command: quartus_map MonopolyLite
+Info (20032): Parallel compilation is enabled and will use up to 2 processors
+Info (12021): Found 1 design units, including 1 entities, in source file /pitung/nitip/telkom university/monopoly/monoply-lite-with-cnn-main/verilog/rtl/cnn_top.v
+    Info (12023): Found entity 1: cnn_top File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 6
+Info (12021): Found 1 design units, including 1 entities, in source file /pitung/nitip/telkom university/monopoly/monoply-lite-with-cnn-main/verilog/rtl/weight_rom.v
+    Info (12023): Found entity 1: weight_rom File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /pitung/nitip/telkom university/monopoly/monoply-lite-with-cnn-main/verilog/rtl/bias_rom.v
+    Info (12023): Found entity 1: bias_rom File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 6
+Info (12021): Found 1 design units, including 1 entities, in source file /pitung/nitip/telkom university/monopoly/monoply-lite-with-cnn-main/verilog/rtl/maxpool.v
+    Info (12023): Found entity 1: maxpool File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/maxpool.v Line: 3
+Info (12021): Found 2 design units, including 2 entities, in source file /pitung/nitip/telkom university/monopoly/monoply-lite-with-cnn-main/verilog/rtl/relu_quant.v
+    Info (12023): Found entity 1: relu_quant File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/relu_quant.v Line: 4
+    Info (12023): Found entity 2: relu_quant_pipe File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/relu_quant.v Line: 30
+Info (12021): Found 1 design units, including 1 entities, in source file /pitung/nitip/telkom university/monopoly/monoply-lite-with-cnn-main/verilog/rtl/argmax.v
+    Info (12023): Found entity 1: argmax File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/argmax.v Line: 3
+Info (12127): Elaborating entity "cnn_top" for the top level hierarchy
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(179): truncated value with size 32 to match size of target (10) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 179
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(180): truncated value with size 32 to match size of target (11) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 180
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(181): truncated value with size 32 to match size of target (10) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 181
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(184): truncated value with size 32 to match size of target (10) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(189): truncated value with size 32 to match size of target (11) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 189
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(193): truncated value with size 32 to match size of target (10) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 193
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(196): truncated value with size 32 to match size of target (9) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 196
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(403): truncated value with size 32 to match size of target (7) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 403
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(407): truncated value with size 32 to match size of target (7) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 407
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(418): truncated value with size 32 to match size of target (5) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 418
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(431): truncated value with size 32 to match size of target (5) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 431
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(436): truncated value with size 32 to match size of target (5) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 436
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(441): truncated value with size 32 to match size of target (4) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 441
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(461): truncated value with size 32 to match size of target (11) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 461
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(476): truncated value with size 32 to match size of target (11) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 476
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(480): truncated value with size 32 to match size of target (11) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 480
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(491): truncated value with size 32 to match size of target (7) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 491
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(504): truncated value with size 32 to match size of target (4) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 504
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(509): truncated value with size 32 to match size of target (4) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 509
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(514): truncated value with size 32 to match size of target (5) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 514
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(534): truncated value with size 32 to match size of target (10) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 534
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(549): truncated value with size 32 to match size of target (13) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 549
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(553): truncated value with size 32 to match size of target (13) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 553
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(564): truncated value with size 32 to match size of target (8) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 564
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(577): truncated value with size 32 to match size of target (3) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 577
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(582): truncated value with size 32 to match size of target (3) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 582
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(587): truncated value with size 32 to match size of target (6) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 587
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(616): truncated value with size 32 to match size of target (12) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 616
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(620): truncated value with size 32 to match size of target (12) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 620
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(638): truncated value with size 32 to match size of target (10) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 638
+Warning (10230): Verilog HDL assignment warning at cnn_top.v(652): truncated value with size 32 to match size of target (3) File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 652
+Info (12128): Elaborating entity "bias_rom" for hierarchy "bias_rom:u_c1_bias" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 139
+Warning (10030): Net "memory.data_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Warning (10030): Net "memory.waddr_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Warning (10030): Net "memory.we_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Info (12128): Elaborating entity "bias_rom" for hierarchy "bias_rom:u_c2_bias" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 142
+Warning (10030): Net "memory.data_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Warning (10030): Net "memory.waddr_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Warning (10030): Net "memory.we_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Info (12128): Elaborating entity "bias_rom" for hierarchy "bias_rom:u_c3_bias" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 145
+Warning (10030): Net "memory.data_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Warning (10030): Net "memory.waddr_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Warning (10030): Net "memory.we_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Info (12128): Elaborating entity "bias_rom" for hierarchy "bias_rom:u_dense_bias" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 148
+Warning (10030): Net "memory.data_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Warning (10030): Net "memory.waddr_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Warning (10030): Net "memory.we_a" at bias_rom.v(17) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Info (12128): Elaborating entity "weight_rom" for hierarchy "weight_rom:u_c1_weight" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 152
+Warning (10030): Net "memory.data_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Warning (10030): Net "memory.waddr_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Warning (10030): Net "memory.we_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Info (12128): Elaborating entity "weight_rom" for hierarchy "weight_rom:u_c2_weight" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 155
+Warning (10030): Net "memory.data_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Warning (10030): Net "memory.waddr_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Warning (10030): Net "memory.we_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Info (12128): Elaborating entity "weight_rom" for hierarchy "weight_rom:u_c3_weight" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 158
+Warning (10030): Net "memory.data_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Warning (10030): Net "memory.waddr_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Warning (10030): Net "memory.we_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Info (12128): Elaborating entity "weight_rom" for hierarchy "weight_rom:u_dense_weight" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 161
+Warning (10030): Net "memory.data_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Warning (10030): Net "memory.waddr_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Warning (10030): Net "memory.we_a" at weight_rom.v(16) has no driver or initial value, using a default initial value '0' File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+Info (12128): Elaborating entity "maxpool" for hierarchy "maxpool:u_c1_pool" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 269
+Info (12128): Elaborating entity "relu_quant_pipe" for hierarchy "relu_quant_pipe:u_c1_quant" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 308
+Info (12128): Elaborating entity "relu_quant_pipe" for hierarchy "relu_quant_pipe:u_c2_quant" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 311
+Info (12128): Elaborating entity "relu_quant_pipe" for hierarchy "relu_quant_pipe:u_c3_quant" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 314
+Info (12128): Elaborating entity "argmax" for hierarchy "argmax:u_argmax" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 361
+Info (276014): Found 5 instances of uninferred RAM logic
+    Info (276004): RAM logic "weight_rom:u_c1_weight|memory" is uninferred due to inappropriate RAM size File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/weight_rom.v Line: 16
+    Info (276004): RAM logic "bias_rom:u_dense_bias|memory" is uninferred due to inappropriate RAM size File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+    Info (276004): RAM logic "bias_rom:u_c3_bias|memory" is uninferred due to inappropriate RAM size File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+    Info (276004): RAM logic "bias_rom:u_c2_bias|memory" is uninferred due to inappropriate RAM size File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+    Info (276004): RAM logic "bias_rom:u_c1_bias|memory" is uninferred due to inappropriate RAM size File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/bias_rom.v Line: 17
+Info (19000): Inferred 15 megafunctions from design logic
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "image_mem_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 1024
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 1024
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "conv1_bank0_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 11
+        Info (286033): Parameter NUMWORDS_A set to 1800
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 11
+        Info (286033): Parameter NUMWORDS_B set to 1800
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "conv1_bank1_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 11
+        Info (286033): Parameter NUMWORDS_A set to 1800
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 11
+        Info (286033): Parameter NUMWORDS_B set to 1800
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "conv1_bank2_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 11
+        Info (286033): Parameter NUMWORDS_A set to 1800
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 11
+        Info (286033): Parameter NUMWORDS_B set to 1800
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "conv1_bank3_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 11
+        Info (286033): Parameter NUMWORDS_A set to 1800
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 11
+        Info (286033): Parameter NUMWORDS_B set to 1800
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "pool1_mem_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 11
+        Info (286033): Parameter NUMWORDS_A set to 1800
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 11
+        Info (286033): Parameter NUMWORDS_B set to 1800
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "conv2_bank0_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 784
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 784
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "conv2_bank1_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 784
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 784
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "conv2_bank2_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 784
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 784
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "conv2_bank3_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 784
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 784
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "pool2_mem_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 576
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 576
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "conv3_mem_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 9
+        Info (286033): Parameter NUMWORDS_A set to 512
+        Info (286033): Parameter WIDTH_B set to 8
+        Info (286033): Parameter WIDTHAD_B set to 9
+        Info (286033): Parameter NUMWORDS_B set to 512
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "weight_rom:u_dense_weight|memory_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 12
+        Info (286033): Parameter NUMWORDS_A set to 4096
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/MonopolyLite.ram0_weight_rom_c6a9bb8.hdl.mif
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "weight_rom:u_c3_weight|memory_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 13
+        Info (286033): Parameter NUMWORDS_A set to 8192
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/MonopolyLite.ram0_weight_rom_c1f69bde.hdl.mif
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "weight_rom:u_c2_weight|memory_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 8
+        Info (286033): Parameter WIDTHAD_A set to 11
+        Info (286033): Parameter NUMWORDS_A set to 2048
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/MonopolyLite.ram0_weight_rom_b6555c6c.hdl.mif
+Info (278001): Inferred 10 megafunctions from design logic
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Mod0" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 179
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Div0" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 179
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Mod4" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Mod2" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 181
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Div1" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 180
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Mod1" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 180
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Div3" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Mod3" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Div4" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+    Info (278004): Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "Div2" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 181
+Info (12130): Elaborated megafunction instantiation "altsyncram:image_mem_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:image_mem_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "10"
+    Info (12134): Parameter "NUMWORDS_A" = "1024"
+    Info (12134): Parameter "WIDTH_B" = "8"
+    Info (12134): Parameter "WIDTHAD_B" = "10"
+    Info (12134): Parameter "NUMWORDS_B" = "1024"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "READ_DURING_WRITE_MODE_MIXED_PORTS" = "OLD_DATA"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_09n1.tdf
+    Info (12023): Found entity 1: altsyncram_09n1 File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/altsyncram_09n1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "altsyncram:conv1_bank0_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:conv1_bank0_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "11"
+    Info (12134): Parameter "NUMWORDS_A" = "1800"
+    Info (12134): Parameter "WIDTH_B" = "8"
+    Info (12134): Parameter "WIDTHAD_B" = "11"
+    Info (12134): Parameter "NUMWORDS_B" = "1800"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "READ_DURING_WRITE_MODE_MIXED_PORTS" = "OLD_DATA"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_69n1.tdf
+    Info (12023): Found entity 1: altsyncram_69n1 File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/altsyncram_69n1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "altsyncram:conv2_bank0_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:conv2_bank0_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "10"
+    Info (12134): Parameter "NUMWORDS_A" = "784"
+    Info (12134): Parameter "WIDTH_B" = "8"
+    Info (12134): Parameter "WIDTHAD_B" = "10"
+    Info (12134): Parameter "NUMWORDS_B" = "784"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "READ_DURING_WRITE_MODE_MIXED_PORTS" = "OLD_DATA"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_o6n1.tdf
+    Info (12023): Found entity 1: altsyncram_o6n1 File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/altsyncram_o6n1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "altsyncram:pool2_mem_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:pool2_mem_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "10"
+    Info (12134): Parameter "NUMWORDS_A" = "576"
+    Info (12134): Parameter "WIDTH_B" = "8"
+    Info (12134): Parameter "WIDTHAD_B" = "10"
+    Info (12134): Parameter "NUMWORDS_B" = "576"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "READ_DURING_WRITE_MODE_MIXED_PORTS" = "OLD_DATA"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_m6n1.tdf
+    Info (12023): Found entity 1: altsyncram_m6n1 File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/altsyncram_m6n1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "altsyncram:conv3_mem_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:conv3_mem_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "9"
+    Info (12134): Parameter "NUMWORDS_A" = "512"
+    Info (12134): Parameter "WIDTH_B" = "8"
+    Info (12134): Parameter "WIDTHAD_B" = "9"
+    Info (12134): Parameter "NUMWORDS_B" = "512"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "READ_DURING_WRITE_MODE_MIXED_PORTS" = "OLD_DATA"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_i3n1.tdf
+    Info (12023): Found entity 1: altsyncram_i3n1 File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/altsyncram_i3n1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "weight_rom:u_dense_weight|altsyncram:memory_rtl_0"
+Info (12133): Instantiated megafunction "weight_rom:u_dense_weight|altsyncram:memory_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "12"
+    Info (12134): Parameter "NUMWORDS_A" = "4096"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/MonopolyLite.ram0_weight_rom_c6a9bb8.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_64e1.tdf
+    Info (12023): Found entity 1: altsyncram_64e1 File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/altsyncram_64e1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "weight_rom:u_c3_weight|altsyncram:memory_rtl_0"
+Info (12133): Instantiated megafunction "weight_rom:u_c3_weight|altsyncram:memory_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "13"
+    Info (12134): Parameter "NUMWORDS_A" = "8192"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/MonopolyLite.ram0_weight_rom_c1f69bde.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_d7e1.tdf
+    Info (12023): Found entity 1: altsyncram_d7e1 File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/altsyncram_d7e1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "weight_rom:u_c2_weight|altsyncram:memory_rtl_0"
+Info (12133): Instantiated megafunction "weight_rom:u_c2_weight|altsyncram:memory_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "8"
+    Info (12134): Parameter "WIDTHAD_A" = "11"
+    Info (12134): Parameter "NUMWORDS_A" = "2048"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/MonopolyLite.ram0_weight_rom_b6555c6c.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_44e1.tdf
+    Info (12023): Found entity 1: altsyncram_44e1 File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/altsyncram_44e1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Mod0" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 179
+Info (12133): Instantiated megafunction "lpm_divide:Mod0" with the following parameter: File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 179
+    Info (12134): Parameter "LPM_WIDTHN" = "5"
+    Info (12134): Parameter "LPM_WIDTHD" = "2"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_32m.tdf
+    Info (12023): Found entity 1: lpm_divide_32m File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/lpm_divide_32m.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_6kh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_6kh File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/sign_div_unsign_6kh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_ise.tdf
+    Info (12023): Found entity 1: alt_u_div_ise File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/alt_u_div_ise.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Div0" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 179
+Info (12133): Instantiated megafunction "lpm_divide:Div0" with the following parameter: File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 179
+    Info (12134): Parameter "LPM_WIDTHN" = "5"
+    Info (12134): Parameter "LPM_WIDTHD" = "2"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_0am.tdf
+    Info (12023): Found entity 1: lpm_divide_0am File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/lpm_divide_0am.tdf Line: 25
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Mod4" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+Info (12133): Instantiated megafunction "lpm_divide:Mod4" with the following parameter: File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+    Info (12134): Parameter "LPM_WIDTHN" = "10"
+    Info (12134): Parameter "LPM_WIDTHD" = "3"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_g3m.tdf
+    Info (12023): Found entity 1: lpm_divide_g3m File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/lpm_divide_g3m.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_jlh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_jlh File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/sign_div_unsign_jlh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_cve.tdf
+    Info (12023): Found entity 1: alt_u_div_cve File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/alt_u_div_cve.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Mod2" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 181
+Info (12133): Instantiated megafunction "lpm_divide:Mod2" with the following parameter: File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 181
+    Info (12134): Parameter "LPM_WIDTHN" = "4"
+    Info (12134): Parameter "LPM_WIDTHD" = "2"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_22m.tdf
+    Info (12023): Found entity 1: lpm_divide_22m File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/lpm_divide_22m.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_5kh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_5kh File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/sign_div_unsign_5kh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_gse.tdf
+    Info (12023): Found entity 1: alt_u_div_gse File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/alt_u_div_gse.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Div1" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 180
+Info (12133): Instantiated megafunction "lpm_divide:Div1" with the following parameter: File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 180
+    Info (12134): Parameter "LPM_WIDTHN" = "7"
+    Info (12134): Parameter "LPM_WIDTHD" = "5"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_5am.tdf
+    Info (12023): Found entity 1: lpm_divide_5am File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/lpm_divide_5am.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_bkh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_bkh File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/sign_div_unsign_bkh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_sse.tdf
+    Info (12023): Found entity 1: alt_u_div_sse File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/alt_u_div_sse.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Div3" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+Info (12133): Instantiated megafunction "lpm_divide:Div3" with the following parameter: File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+    Info (12134): Parameter "LPM_WIDTHN" = "10"
+    Info (12134): Parameter "LPM_WIDTHD" = "6"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_gbm.tdf
+    Info (12023): Found entity 1: lpm_divide_gbm File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/lpm_divide_gbm.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_mlh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_mlh File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/sign_div_unsign_mlh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_ive.tdf
+    Info (12023): Found entity 1: alt_u_div_ive File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/alt_u_div_ive.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Mod3" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+Info (12133): Instantiated megafunction "lpm_divide:Mod3" with the following parameter: File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+    Info (12134): Parameter "LPM_WIDTHN" = "10"
+    Info (12134): Parameter "LPM_WIDTHD" = "6"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_j3m.tdf
+    Info (12023): Found entity 1: lpm_divide_j3m File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/lpm_divide_j3m.tdf Line: 25
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Div4" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+Info (12133): Instantiated megafunction "lpm_divide:Div4" with the following parameter: File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 184
+    Info (12134): Parameter "LPM_WIDTHN" = "6"
+    Info (12134): Parameter "LPM_WIDTHD" = "3"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_2am.tdf
+    Info (12023): Found entity 1: lpm_divide_2am File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/lpm_divide_2am.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_8kh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_8kh File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/sign_div_unsign_8kh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_mse.tdf
+    Info (12023): Found entity 1: alt_u_div_mse File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/alt_u_div_mse.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "lpm_divide:Div2" File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 181
+Info (12133): Instantiated megafunction "lpm_divide:Div2" with the following parameter: File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/verilog/rtl/cnn_top.v Line: 181
+    Info (12134): Parameter "LPM_WIDTHN" = "8"
+    Info (12134): Parameter "LPM_WIDTHD" = "6"
+    Info (12134): Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info (12021): Found 1 design units, including 1 entities, in source file db/lpm_divide_7am.tdf
+    Info (12023): Found entity 1: lpm_divide_7am File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/lpm_divide_7am.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/sign_div_unsign_dkh.tdf
+    Info (12023): Found entity 1: sign_div_unsign_dkh File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/sign_div_unsign_dkh.tdf Line: 25
+Info (12021): Found 1 design units, including 1 entities, in source file db/alt_u_div_0te.tdf
+    Info (12023): Found entity 1: alt_u_div_0te File: E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/db/alt_u_div_0te.tdf Line: 23
+Info (286030): Timing-Driven Synthesis is running
+Info (17049): 198 registers lost all their fanouts during netlist optimizations.
+Info (144001): Generated suppressed messages file E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/output/MonopolyLite.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 3142 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 22 input pins
+    Info (21059): Implemented 229 output pins
+    Info (21061): Implemented 2754 logic cells
+    Info (21064): Implemented 120 RAM segments
+    Info (21062): Implemented 17 DSP elements
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 55 warnings
+    Info: Peak virtual memory: 4856 megabytes
+    Info: Processing ended: Tue Dec 29 13:57:54 2026
+    Info: Elapsed time: 00:00:34
+    Info: Total CPU time (on all processors): 00:00:44
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Tue Dec 29 13:57:55 2026
+Info: Command: quartus_fit MonopolyLite
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = MonopolyLite
+Info: Revision = MonopolyLite
+Info (20032): Parallel compilation is enabled and will use up to 2 processors
+Info (119006): Selected device 5CSXFC6D6F31C6 for design "MonopolyLite"
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Warning (292013): Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.
+Warning (15714): Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Info (176045): Design uses memory blocks. Violating setup or hold times of memory block address registers for either read or write operations could cause memory contents to be corrupted. Make sure that all memory block address registers meet the setup and hold time requirements.
+Critical Warning (169085): No exact pin location assignment(s) for 251 pins of 251 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report.
+Info (184020): Starting Fitter periphery placement operations
+Info (11191): Automatically promoted 2 clocks (2 global)
+    Info (11162): clk~inputCLKENA0 with 1138 fanout uses global clock CLKCTRL_G14
+        Info (12525): This signal is driven by core routing -- it may be moved during placement to reduce routing delays
+    Info (11162): rst_n~inputCLKENA0 with 513 fanout uses global clock CLKCTRL_G9
+Warning (16406): 1 global input pin(s) will use non-dedicated clock routing
+    Warning (16469): Source REFCLK I/O cannot be routed using dedicated clock routing for global clock driver clk~inputCLKENA0, placed at CLKCTRL_G14
+        Info (179012): Refclk input I/O pad clk is placed onto PIN_AA26
+Info (184021): Fitter periphery placement operations ending: elapsed time is 00:00:01
+Info (176233): Starting register packing
+Info (332104): Reading SDC File: 'MonopolyLite.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332129): Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+Info (332111): Found 1 clocks
+    Info (332111):   Period   Clock Name
+    Info (332111): ======== ============
+    Info (332111):   20.000          clk
+Info (176235): Finished register packing
+    Extra Info (176218): Packed 18 registers into blocks of type DSP block
+    Extra Info (176220): Created 10 register duplicates
+Info (11798): Fitter preparation operations ending: elapsed time is 00:00:18
+Info (170189): Fitter placement preparation operations beginning
+Info (14951): The Fitter is using Advanced Physical Optimization.
+Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:15
+Info (170191): Fitter placement operations beginning
+Info (170137): Fitter placement was successful
+Info (170192): Fitter placement operations ending: elapsed time is 00:00:17
+Info (170193): Fitter routing operations beginning
+Info (170195): Router estimated average interconnect usage is 1% of the available device resources
+    Info (170196): Router estimated peak interconnect usage is 16% of the available device resources in the region that extends from location X56_Y0 to location X66_Y10
+Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+    Info (170201): Optimizations that may affect the design's routability were skipped
+    Info (170200): Optimizations that may affect the design's timing were skipped
+Info (170194): Fitter routing operations ending: elapsed time is 00:00:12
+Info (11888): Total time spent on timing analysis during the Fitter is 8.04 seconds.
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (11801): Fitter post-fit operations ending: elapsed time is 00:00:21
+Info (144001): Generated suppressed messages file E:/PITUNG/NITIP/TELKOM UNIVERSITY/monopoly/Monoply-Lite-with-CNN-main/quartus/output/MonopolyLite.fit.smsg
+Info: Quartus Prime Fitter was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 6195 megabytes
+    Info: Processing ended: Tue Dec 29 14:00:10 2026
+    Info: Elapsed time: 00:02:15
+    Info: Total CPU time (on all processors): 00:02:47
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Tue Dec 29 14:00:11 2026
+Info: Command: quartus_sta MonopolyLite
+Info: qsta_default_script.tcl version: #1
+Info (20032): Parallel compilation is enabled and will use up to 2 processors
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (332104): Reading SDC File: 'MonopolyLite.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1100mV 85C Model
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -1.225
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -1.225             -40.529 clk 
+Info (332146): Worst-case hold slack is 0.226
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.226               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 8.860
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     8.860               0.000 clk 
+Info: Analyzing Slow 1100mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -1.889
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -1.889             -65.919 clk 
+Info (332146): Worst-case hold slack is 0.216
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.216               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 8.802
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     8.802               0.000 clk 
+Info: Analyzing Fast 1100mV 85C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 8.549
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     8.549               0.000 clk 
+Info (332146): Worst-case hold slack is 0.132
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.132               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 8.784
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     8.784               0.000 clk 
+Info: Analyzing Fast 1100mV 0C Model
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 9.206
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.206               0.000 clk 
+Info (332146): Worst-case hold slack is 0.121
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.121               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 8.776
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     8.776               0.000 clk 
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 5181 megabytes
+    Info: Processing ended: Tue Dec 29 14:00:32 2026
+    Info: Elapsed time: 00:00:21
+    Info: Total CPU time (on all processors): 00:00:22
+Synthesis selesai. Periksa output/report dan output/*.fit.rpt.
