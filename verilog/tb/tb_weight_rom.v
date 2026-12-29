@@ -11,7 +11,7 @@ module tb_weight_rom;
     weight_rom #(
         .ADDR_WIDTH(12),
         .DEPTH(3072),
-        .MEM_FILE("../weights/dense_w.mem"),
+        .MEM_FILE("verilog/weights/dense_w.mem"),
         .DATA_WIDTH(8)
     ) dut (
         .clk(clk),
