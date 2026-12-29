@@ -11,7 +11,7 @@ module tb_bias_rom;
     bias_rom #(
         .ADDR_WIDTH(3),
         .DEPTH(8),
-        .MEM_FILE("../weights/conv1_b.mem")
+        .MEM_FILE("verilog/weights/conv1_b.mem")
     ) dut (
         .clk(clk),
         .address(address),
