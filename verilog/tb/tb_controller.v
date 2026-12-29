@@ -4,7 +4,7 @@
 module tb_controller;
 
     reg clk;
-    reg reset;
+    reg rst_n;
     reg start;
     reg datapath_done;
 
@@ -13,7 +13,7 @@ module tb_controller;
 
     controller dut (
         .clk(clk),
-        .reset(reset),
+        .rst_n(rst_n),
         .start(start),
         .datapath_done(datapath_done),
         .busy(busy),
@@ -24,7 +24,7 @@ module tb_controller;
 
     initial begin
         clk = 0;
-        reset = 1;
+        rst_n = 0;
         start = 0;
         datapath_done = 0;
 
@@ -34,7 +34,7 @@ module tb_controller;
 
         // Reset
         #10;
-        reset = 0;
+        rst_n = 1;
 
         // Start proses
         @(negedge clk);
@@ -50,8 +50,11 @@ module tb_controller;
         @(negedge clk);
         datapath_done = 0;
 
-        // Periksa hasil
+        // FINISH state memberi sinyal done pada posedge berikutnya
+        @(posedge clk);
         #1;
+
+        // Periksa hasil
         if (done === 1'b1)
             $display("CONTROLLER TEST PASSED");
         else
