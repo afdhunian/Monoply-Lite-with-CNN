@@ -1,1 +1,0 @@
-berisikan dataset training
