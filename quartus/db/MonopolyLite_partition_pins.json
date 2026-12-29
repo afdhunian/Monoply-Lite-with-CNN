@@ -1,0 +1,1013 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "busy",
+					"strict" : false
+				},
+				{
+					"name" : "done",
+					"strict" : false
+				},
+				{
+					"name" : "class_index[0]",
+					"strict" : false
+				},
+				{
+					"name" : "class_index[1]",
+					"strict" : false
+				},
+				{
+					"name" : "class_index[2]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[0]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[1]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[2]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[3]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[4]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[5]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[6]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[7]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[8]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[9]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[10]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[11]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[12]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[13]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[14]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[15]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[16]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[17]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[18]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[19]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[20]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[21]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[22]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[23]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[24]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[25]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[26]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[27]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[28]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[29]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[30]",
+					"strict" : false
+				},
+				{
+					"name" : "logit0[31]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[7]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[8]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[9]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[10]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[11]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[12]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[13]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[14]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[15]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[16]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[17]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[18]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[19]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[20]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[21]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[22]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[23]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[24]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[25]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[26]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[27]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[28]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[29]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[30]",
+					"strict" : false
+				},
+				{
+					"name" : "logit1[31]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[0]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[1]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[2]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[3]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[4]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[5]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[6]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[7]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[8]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[9]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[10]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[11]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[12]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[13]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[14]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[15]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[16]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[17]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[18]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[19]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[20]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[21]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[22]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[23]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[24]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[25]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[26]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[27]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[28]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[29]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[30]",
+					"strict" : false
+				},
+				{
+					"name" : "logit2[31]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[0]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[1]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[2]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[3]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[4]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[5]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[6]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[7]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[8]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[9]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[10]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[11]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[12]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[13]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[14]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[15]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[16]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[17]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[18]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[19]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[20]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[21]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[22]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[23]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[24]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[25]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[26]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[27]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[28]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[29]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[30]",
+					"strict" : false
+				},
+				{
+					"name" : "logit3[31]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[0]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[1]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[2]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[3]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[4]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[5]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[6]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[7]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[8]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[9]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[10]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[11]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[12]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[13]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[14]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[15]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[16]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[17]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[18]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[19]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[20]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[21]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[22]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[23]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[24]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[25]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[26]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[27]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[28]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[29]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[30]",
+					"strict" : false
+				},
+				{
+					"name" : "logit4[31]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[0]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[1]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[2]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[3]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[4]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[5]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[6]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[7]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[8]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[9]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[10]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[11]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[12]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[13]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[14]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[15]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[16]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[17]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[18]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[19]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[20]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[21]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[22]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[23]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[24]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[25]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[26]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[27]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[28]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[29]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[30]",
+					"strict" : false
+				},
+				{
+					"name" : "logit5[31]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[0]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[1]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[2]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[3]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[4]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[5]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[6]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[7]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[8]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[9]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[10]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[11]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[12]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[13]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[14]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[15]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[16]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[17]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[18]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[19]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[20]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[21]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[22]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[23]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[24]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[25]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[26]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[27]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[28]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[29]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[30]",
+					"strict" : false
+				},
+				{
+					"name" : "margin[31]",
+					"strict" : false
+				},
+				{
+					"name" : "start",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "rst_n",
+					"strict" : false
+				},
+				{
+					"name" : "wr_en",
+					"strict" : false
+				},
+				{
+					"name" : "pixel_in[0]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[0]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[1]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[2]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[3]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[4]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[5]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[6]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[7]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[8]",
+					"strict" : false
+				},
+				{
+					"name" : "wr_addr[9]",
+					"strict" : false
+				},
+				{
+					"name" : "pixel_in[1]",
+					"strict" : false
+				},
+				{
+					"name" : "pixel_in[2]",
+					"strict" : false
+				},
+				{
+					"name" : "pixel_in[3]",
+					"strict" : false
+				},
+				{
+					"name" : "pixel_in[4]",
+					"strict" : false
+				},
+				{
+					"name" : "pixel_in[5]",
+					"strict" : false
+				},
+				{
+					"name" : "pixel_in[6]",
+					"strict" : false
+				},
+				{
+					"name" : "pixel_in[7]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
