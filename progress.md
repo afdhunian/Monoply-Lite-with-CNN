@@ -1,7 +1,5 @@
 # Project Progress
 
-Catatan perkembangan proyek **Monopoly Lite with CNN Dice Recognition on FPGA**.
-
 ## Status Saat Ini
 
 Pengembangan CNN dan ekspor bobot INT8 sudah dilakukan. Beberapa modul dasar RTL Verilog dan satu testbench MAC juga sudah tersedia. Namun, integrasi CNN secara penuh, integrasi kamera, game engine, dan pengujian pada board FPGA masih perlu dikerjakan.
@@ -26,7 +24,8 @@ Pengembangan CNN dan ekspor bobot INT8 sudah dilakukan. Beberapa modul dasar RTL
 - [ ] Menghubungkan datapath dengan Controller hingga sinyal `done` dapat dihasilkan.
 - [ ] Membuat testbench untuk setiap modul dan pengujian integrasi CNN.
 - [ ] Membandingkan hasil simulasi RTL dengan output referensi Python.
-- [ ] Memperbarui dokumentasi agar sesuai dengan implementasi aktual.
+- [x] Memverifikasi pembacaan awal bobot/bias dense melalui Icarus ROM parity test.
+- [ ] Memverifikasi seluruh test vector Python terhadap RTL end-to-end. Img0 sudah lulus parity exact.
 
 ## 3. Planned
 
