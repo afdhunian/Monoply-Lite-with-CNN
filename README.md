@@ -375,8 +375,32 @@ powershell -ExecutionPolicy Bypass -File quartus/run_synthesis.ps1
 Laporan yang dihasilkan: `quartus/output/MonopolyLite.fit.summary` dan `MonopolyLite.sta.summary`.
 
 ---
+## 15. Other FPGA Projects
 
-## 15. Penulis
+### NIOS V (RISC-V) SoC Design on FPGA Cyclone-V
+
+In addition to the Monopoly Lite with CNN project, this repository also includes a separate FPGA development project focused on designing and implementing a System-on-Chip (SoC) using the NIOS V processor based on the RISC-V architecture.
+
+The project demonstrates the development of a custom hardware peripheral using Verilog HDL to control 10 LEDs through the NIOS V processor. It covers SoC integration using Platform Designer, software development, ModelSim simulation, and hardware implementation on the Intel Cyclone-V FPGA platform.
+
+**Project Repositories**
+
+- [Standalone GitHub Repository](https://github.com/afdhunian/NIOS-V-RISC-V-SoC-Design-Cyclone-V) - Original repository containing the complete NIOS V project.
+- [Integrated Project Folder](https://github.com/afdhunian/Monoply-Lite-with-CNN/tree/main/NIOS-V-RISC-V-SoC-Design-Cyclone-V) - NIOS V project directory within this repository.
+
+**Video Tutorial**
+
+[NIOS V RISC-V SoC Design on FPGA Cyclone-V – Watch on YouTube](https://youtu.be/VhNwVoe7V5U)
+
+**Learning Materials and Technical References**
+
+Dr. Rizki Ardianto Priramadhi, S.T., M.T.
+
+- [Academic Profile](https://rizkia.staff.telkomuniversity.ac.id/)
+- [GitHub Profile](https://github.com/rizki-ap)
+
+---
+## 16. Penulis
 
 **Muhamad Afdhu**  
 Electrical Engineering — Telkom University
