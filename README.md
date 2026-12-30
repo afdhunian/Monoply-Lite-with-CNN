@@ -374,13 +374,13 @@ powershell -ExecutionPolicy Bypass -File quartus/run_synthesis.ps1
 
 Laporan yang dihasilkan: `quartus/output/MonopolyLite.fit.summary` dan `MonopolyLite.sta.summary`.
 
+---
+
 ## 15. Project Report
 
 The complete project documentation is available in the following PDF:
 
 [**View Final Project Report**](dokumentasi/Final%20Project%20Report.pdf)
-
----
 
 ---
 ## 16. Other FPGA Projects
