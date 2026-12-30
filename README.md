@@ -374,8 +374,16 @@ powershell -ExecutionPolicy Bypass -File quartus/run_synthesis.ps1
 
 Laporan yang dihasilkan: `quartus/output/MonopolyLite.fit.summary` dan `MonopolyLite.sta.summary`.
 
+## 15. Project Report
+
+The complete project documentation is available in the following PDF:
+
+[**View Final Project Report**](dokumentasi/Final%20Project%20Report.pdf)
+
 ---
-## 15. Other FPGA Projects
+
+---
+## 16. Other FPGA Projects
 
 ### NIOS V (RISC-V) SoC Design on FPGA Cyclone-V
 
@@ -400,7 +408,7 @@ Dr. Rizki Ardianto Priramadhi, S.T., M.T.
 - [GitHub Profile](https://github.com/rizki-ap)
 
 ---
-## 16. Penulis
+## 17. Penulis
 
 **Muhamad Afdhu**  
 Electrical Engineering — Telkom University
